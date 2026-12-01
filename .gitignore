@@ -1,1 +1,15 @@
 .pio
+.cache/
+build/
+bin/debug/
+logs/
+pid.json
+
+*.o
+*.om
+*.omx
+*.log
+*.mp4
+src/sampleYOLOV7MultiInput/modelok.tar
+src/sampleYOLOV7MultiInput/detailyolo7.txt
+src/sampleYOLOV7MultiInput/data/*.mp4

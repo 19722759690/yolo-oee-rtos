@@ -1,0 +1,1009 @@
+[INFO] The sample starts to run
+[INFO]  Acl init ok
+[INFO]  Open device 0 ok
+[INFO]  Use default context currently
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  Video ../data/car0.mp4, type 27, profile 100, width:1920, height:1080, fps:30
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  get current context
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  Vdec process init start...
+[INFO]  get current context
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  VDEC width 1920, height 1080
+[INFO]  Vdec process init start...
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Vdec create stream ok
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start vdec subscribe thread...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  Start create vdec channel by desc...
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  dvpp init resource ok
+[INFO]  dvpp init resource ok
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Create vdec channel ok
+[INFO]  Video ../data/car0.mp4 decode init ok
+[INFO]  Video ../data/car0.mp4 decode status 1
+[INFO]  Load model ../model/yolov7x.om success
+[INFO]  Create model description success
+[INFO]  Create model(../model/yolov7x.om) output success
+[INFO]  Init model ../model/yolov7x.om success
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect PostprocessThread thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Start ffmpeg decode video ../data/car0.mp4 ...
+[INFO]  Open video ../data/car0.mp4 ...
+[INFO]  Set parameters for ../data/car0.mp4
+[INFO]  Set parameters for ../data/car0.mp4 end
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Inference thread ignore msg 1
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Detect Preprocess thread ignore msg 1
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Start decode frame of video ../data/car0.mp4 ...
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Ffmpeg decoder ../data/car0.mp4 finished
+[INFO]  Last frame decoded by dvpp, change status to 4
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  No frame to read anymore
+[INFO]  Receive exit message, exit now
+[INFO]  Unload model ../model/yolov7x.om success
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  Vdec subscribe thread exit!
+[INFO]  Destory report thread success.
+[INFO]  AclLite thread 0 released
+[INFO]  AclLite thread 43 released
+[INFO]  AclLite thread 1 released
+[INFO]  AclLite thread 2 released
+[INFO]  AclLite thread 3 released
+[INFO]  AclLite thread 4 released
+[INFO]  AclLite thread 5 released
+[INFO]  AclLite thread 6 released
+[INFO]  AclLite thread 7 released
+[INFO]  AclLite thread 8 released
+[INFO]  AclLite thread 9 released
+[INFO]  AclLite thread 10 released
+[INFO]  AclLite thread 11 released
+[INFO]  AclLite thread 12 released
+[INFO]  AclLite thread 13 released
+[INFO]  AclLite thread 14 released
+[INFO]  AclLite thread 15 released
+[INFO]  AclLite thread 16 released
+[INFO]  AclLite thread 17 released
+[INFO]  AclLite thread 18 released
+[INFO]  AclLite thread 19 released
+[INFO]  AclLite thread 20 released
+[INFO]  AclLite thread 21 released
+[INFO]  AclLite thread 22 released
+[INFO]  AclLite thread 23 released
+[INFO]  AclLite thread 24 released
+[INFO]  AclLite thread 25 released
+[INFO]  AclLite thread 26 released
+[INFO]  AclLite thread 27 released
+[INFO]  AclLite thread 28 released
+[INFO]  AclLite thread 29 released
+[INFO]  AclLite thread 30 released
+[INFO]  AclLite thread 31 released
+[INFO]  AclLite thread 32 released
+[INFO]  AclLite thread 33 released
+[INFO]  AclLite thread 34 released
+[INFO]  AclLite thread 35 released
+[INFO]  AclLite thread 36 released
+[INFO]  AclLite thread 37 released
+[INFO]  AclLite thread 38 released
+[INFO]  AclLite thread 39 released
+[INFO]  AclLite thread 40 released
+[INFO]  AclLite thread 41 released
+[INFO]  AclLite thread 42 released
+[INFO]  AclLite thread 44 released
+[INFO]  AclLite thread 45 released
+[INFO]  AclLite thread 46 released
+[INFO]  AclLite thread 47 released
+[INFO]  AclLite thread 48 released
+[INFO]  AclLite thread 49 released
+[INFO]  AclLite thread 50 released
+[INFO]  AclLite thread 51 released
+[INFO]  AclLite thread 52 released
+[INFO]  AclLite thread 53 released
+[INFO]  AclLite thread 54 released
+[INFO]  AclLite thread 55 released
+[INFO]  AclLite thread 56 released
+[INFO]  AclLite thread 57 released
+[INFO]  AclLite thread 58 released
+[INFO]  AclLite thread 59 released
+[INFO]  AclLite thread 60 released
+[INFO]  AclLite thread 61 released
+[INFO]  AclLite thread 62 released
+[INFO]  AclLite thread 63 released
+[INFO]  AclLite thread 64 released
+[INFO]  AclLite thread 65 released
+[INFO]  AclLite thread 66 released
+[INFO]  AclLite thread 67 released
+[INFO]  AclLite thread 68 released
+[INFO]  AclLite thread 69 released
+[INFO]  AclLite thread 70 released
+[INFO]  AclLite thread 71 released
+[INFO]  AclLite thread 72 released
+[INFO]  AclLite thread 73 released
+[INFO]  AclLite thread 74 released
+[INFO]  AclLite thread 75 released
+[INFO]  AclLite thread 76 released
+[INFO]  AclLite thread 77 released
+[INFO]  AclLite thread 78 released
+[INFO]  AclLite thread 79 released
+[INFO]  AclLite thread 80 released
+[INFO]  AclLite thread 81 released
+[INFO]  AclLite thread 82 released
+[INFO]  AclLite thread 83 released
+[INFO]  AclLite thread 84 released
+[INFO]  AclLite thread 85 released
+[INFO]  AclLite thread 86 released
+[INFO]  AclLite thread 87 released
+[INFO]  AclLite thread 88 released
+[INFO]  AclLite thread 89 released
+[INFO]  AclLite thread 90 released
+[INFO]  AclLite thread 91 released
+[INFO]  AclLite thread 92 released
+[INFO]  AclLite thread 93 released
+[INFO]  AclLite thread 94 released
+[INFO]  AclLite thread 95 released
+[INFO]  AclLite thread 96 released
+[INFO]  AclLite thread 97 released
+[INFO]  AclLite thread 98 released
+[INFO]  AclLite thread 99 released
+[INFO]  AclLite thread 100 released
+[INFO]  AclLite thread 101 released
+[INFO]  AclLite thread 102 released
+[INFO]  AclLite thread 103 released
+[INFO]  AclLite thread 104 released
+[INFO]  AclLite thread 105 released
+[INFO]  AclLite thread 106 released
+[INFO]  AclLite thread 107 released
+[INFO]  AclLite thread 108 released
+[INFO]  AclLite thread 109 released
+[INFO]  AclLite thread 110 released
+[INFO]  AclLite thread 111 released
+[INFO]  AclLite thread 112 released
+[INFO]  AclLite thread 113 released
+[INFO]  AclLite thread 114 released
+[INFO]  AclLite thread 115 released
+[INFO]  AclLite thread 116 released
+[INFO]  AclLite thread 117 released
+[INFO]  AclLite thread 118 released
+[INFO]  AclLite thread 119 released
+[INFO]  AclLite thread 120 released
+[INFO]  AclLite thread 121 released
+[INFO]  AclLite thread 122 released
+[INFO]  AclLite thread 123 released
+[INFO]  AclLite thread 124 released
+[INFO]  AclLite thread 125 released
+[INFO]  AclLite thread 126 released
+[INFO]  AclLite thread 127 released
+[INFO]  AclLite thread 128 released
+[INFO]  AclLite thread 129 released
+[INFO]  destroy context ok
+[INFO]  Reset device 0 ok
+[INFO]  Finalize acl ok
+[INFO] The program runs successfully

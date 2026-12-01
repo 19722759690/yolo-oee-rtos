@@ -1,0 +1,142 @@
+{
+    "workspace_name": "yolov7-1201",
+    "project_name": "yolo",
+    "project_path": "/home/j/QSemOSIdeProjects",
+    "project_id": "1796091343426",
+    "create_time": "2026-12-01 10:15:43",
+    "board_id": "speed310p",
+    "type": "cpp",
+    "template": "C++",
+    "toolchain": [],
+    "sdk": [
+        {
+            "sysCmd": true,
+            "sdk_path_url": "/home/j/S/projects/310P-guochuangbutie/workspace/project/qsemos-image-speed-310P-20260920130738.toolchain.sh",
+            "boards": [
+                "speed310p"
+            ],
+            "board_name": "斯贝达310p",
+            "OS": "qsemos",
+            "sdk_name": "qsemos-image-speed-310P-20260920130738",
+            "sdk_isrun_path": false,
+            "sdk_run_path": "/home/j/S/projects/310P-guochuangbutie/workspace/project/sdk/qsemos-image-speed-310P-20260920130738",
+            "status": "1",
+            "id": "qsemos-image-speed-310P-20260920130738",
+            "name": "qsemos-image-speed-310P-20260920130738",
+            "sdk_checked": true
+        }
+    ],
+    "projects_config": {
+        "platform": {
+            "Platform": "arm64",
+            "Board": "斯贝达310p",
+            "target_machine_type": ""
+        },
+        "build": {
+            "Compiler": "",
+            "build_type": "debug"
+        },
+        "upload": {
+            "upload_port": "",
+            "upload_protocol": "",
+            "upload_partitions": [],
+            "upload_flags": "",
+            "upload_partitions_profile": "",
+            "use_partitions_profile": false,
+            "upload_loader_bin": "yes"
+        },
+        "debug": {
+            "debug_tool": "OpenOCD",
+            "debug_file": "",
+            "debug_client": "/usr/bin/gdb-multiarch",
+            "debug_extra_cmds": "",
+            "debug_server": "127.0.0.1:1234",
+            "debug_port": "22",
+            "debug_args": "",
+            "debug_servername": "root",
+            "debug_target_path": "/home/root",
+            "debug_types": [
+                "cppdbg"
+            ],
+            "objdumpPath": "/opt/buildtools/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump"
+        },
+        "monitor": {
+            "monitor_speed": 115200
+        },
+        "qemu": {
+            "qemu_name": "qemu-system-aarch64",
+            "version": "",
+            "machine": "virt",
+            "netdev": "user,hostfwd=tcp::2222-:22,hostfwd=tcp::58001-:58001,hostfwd=tcp::58002-:58002,hostfwd=tcp::1234-:1234",
+            "fsdev": "",
+            "memory": "2G",
+            "smp": 4,
+            "cpu": "cortex-a53",
+            "nographic": true,
+            "debug_mode": false,
+            "kernel_image_path": "embedded_img/arm64/zImage",
+            "rootfs_path": "embedded_img/arm64/newrootfs.img",
+            "kernel_extra_cmds": "console=ttyAMA0 root=/dev/vda mem=1G rw",
+            "dts_path": "",
+            "qemu_templete": "qemu-3568"
+        }
+    },
+    "projects_manager": {
+        "workspace_file": "yolov7-1201WS.code-workspace",
+        "project_workspace": {
+            "key": "yolov7-1201WS",
+            "project_workspace": "yolov7-1201WS",
+            "project_group": "",
+            "project_name": "yolov7-1201WS",
+            "group_type": "主项目",
+            "update_time": "2026-12-01 10:15:43",
+            "project_path": "/home/j/QSemOSIdeProjects/yolov7-1201WS"
+        },
+        "project_group": {
+            "key": "yolov7-1201WS:QSemosGRP",
+            "project_workspace": "yolov7-1201WS",
+            "project_group": "QSemosGRP",
+            "project_name": "QSemosGRP",
+            "group_type": "项目分组",
+            "update_time": "2026-12-01 10:15:43",
+            "project_path": "/home/j/QSemOSIdeProjects/yolov7-1201WS/QSemosGRP"
+        },
+        "project_item": {
+            "key": "yolov7-1201WS:QSemosGRP:yolo",
+            "project_workspace": "yolov7-1201WS",
+            "project_group": "QSemosGRP",
+            "project_name": "yolo",
+            "project_type": "cpp",
+            "group_type": "软实时",
+            "board_name": "斯贝达310p",
+            "platform": "arm64",
+            "update_time": "2026-12-01 10:15:43",
+            "project_path": "/home/j/QSemOSIdeProjects/yolov7-1201WS/QSemosGRP/yolo"
+        }
+    },
+    "makefile": {
+        "CC": "g++",
+        "BUILD_DIR": "$(current_path)/bin",
+        "SRC_DIRS": "$(current_path)/src",
+        "INCLUDE_DIRS": "$(current_path)/include/inner",
+        "LIBRARY_DIRS": "$(current_path)/lib",
+        "SRC": "$(wildcard $(foreach dir,$(SRC_DIRS),$(dir)/*.cpp))",
+        "OBJ": "$(patsubst %.cpp,%.o,$(SRC))",
+        "LIBRARIES": "",
+        "CFLAGS": "",
+        "TARGET": "main"
+    },
+    "cmake": {
+        "CMAKECOMPILER": "cmake",
+        "CMAKELIST": "./",
+        "COMPILER_C": "gcc",
+        "COMPILER_CPP": "g++",
+        "IS_NINJA": false,
+        "NINJA_PAH": "/home/hymn/.local/bin/ninja",
+        "INCLUDE_DIRS": "${CMAKE_SOURCE_DIR}/../include/inner",
+        "LIBRARY": "${CMAKE_SOURCE_DIR}/../lib",
+        "PARAME": "-Wall",
+        "TARGET": "main",
+        "ADDITIONAL": ""
+    }
+}

@@ -1,0 +1,285 @@
+cmake_minimum_required(VERSION 3.10)
+project(<%= project_name %>)
+
+# 默认构建类型（如果未指定，默认 Release）
+if(NOT CMAKE_BUILD_TYPE)
+    set(CMAKE_BUILD_TYPE "Release")
+endif()
+
+message("Build type: ${CMAKE_BUILD_TYPE}")
+
+# 查找源文件
+file(GLOB SOURCES "${CMAKE_BINARY_DIR}/../src/*.cpp")
+
+# 添加额外源文件
+<% if (typeof dependencies !== 'undefined' && dependencies.source_code && Array.isArray(dependencies.source_code)) { 
+  for (let i = 0; i < dependencies.source_code.length; i++) { 
+    let dep = dependencies.source_code[i]; 
+    if (dep.source_path) { 
+      if (dep.copy_flag !== true && dep.copy_flag !== "true") { %>
+list(APPEND SOURCES "${CMAKE_BINARY_DIR}/../<%= dep.source_path %>")
+<%    } 
+    } 
+  } 
+} %>
+
+# 添加一个可执行文件
+add_executable(<%= cmake.TARGET %> ${SOURCES})
+
+# 添加头文件目录
+# 初始化头文件目录列表
+set(INCLUDE_DIRS
+    ${CMAKE_SOURCE_DIR}/../include/inner
+)
+<% if (typeof dependencies !== 'undefined' && dependencies.headers && Array.isArray(dependencies.headers)) { 
+  for (let i = 0; i < dependencies.headers.length; i++) { 
+    let dep = dependencies.headers[i]; 
+    if (dep.header_path) { 
+      if (dep.copy_flag !== true && dep.copy_flag !== "true") { %>
+set(HEADER_FILE1 "${CMAKE_SOURCE_DIR}/../<%= dep.header_path %>")
+get_filename_component(HEADER_DIR1 ${HEADER_FILE1} DIRECTORY)
+list(APPEND INCLUDE_DIRS ${HEADER_DIR1})
+<%    } 
+    } 
+  } 
+} %>
+target_include_directories(<%= cmake.TARGET %> PRIVATE ${INCLUDE_DIRS})
+
+#添加库文件
+# 指定库文件目录
+link_directories(<%= cmake.LIBRARY %>)
+# 动态获取库文件并提取库名
+file(GLOB LIB_FILES "<%= cmake.LIBRARY %>/*.a" "<%= cmake.LIBRARY %>/*.so")
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+  file(GLOB LIB_FILES_DEBUG "<%= cmake.LIBRARY %>/debug/*.a" "<%= cmake.LIBRARY %>/debug/*.so")
+  list(APPEND LIB_FILES ${LIB_FILES_DEBUG})
+else()
+  file(GLOB LIB_FILES_RELEASE "<%= cmake.LIBRARY %>/release/*.a" "<%= cmake.LIBRARY %>/release/*.so")
+  list(APPEND LIB_FILES ${LIB_FILES_RELEASE})
+endif()
+set(LIBRARIES "")
+foreach(LIB_FILE ${LIB_FILES})
+    get_filename_component(LIB_FILENAME ${LIB_FILE} NAME)
+    # 处理静态库（.a）
+    if(LIB_FILENAME MATCHES "\\.a$")
+        string(REGEX REPLACE "^lib(.*)\\.a$" "\\1" LIB_NAME ${LIB_FILENAME})
+    # 处理动态库（.so）
+    elseif(LIB_FILENAME MATCHES "\\.so$")
+        string(REGEX REPLACE "^lib(.*)\\.so$" "\\1" LIB_NAME ${LIB_FILENAME})
+    endif()
+    list(APPEND LIBRARIES ${LIB_NAME})
+endforeach()
+
+# 链接所有lib库文件
+target_link_libraries(<%= cmake.TARGET %> PRIVATE ${LIB_FILES})
+
+# 添加库文件目录和库文件
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    # 添加 debug 库文件目录
+    <%
+    // 收集 debug 的 RPATH 信息
+    let custom_rpaths_debug = [];
+    let has_origin_debug = false;
+    
+    if (typeof dependencies !== 'undefined' && dependencies.library_debug && Array.isArray(dependencies.library_debug)) {
+      for (let i = 0; i < dependencies.library_debug.length; i++) {
+        let dep = dependencies.library_debug[i];
+        if (dep.library_path) {
+          if (dep.copy_flag !== true && dep.copy_flag !== "true") {
+    %>
+    set(LIBRARY_FILE1 "${CMAKE_SOURCE_DIR}/../<%= dep.library_path %>")
+    target_link_directories(<%= cmake.TARGET %> PRIVATE ${LIBRARY_FILE1})
+    <%
+          }
+        }
+      }
+    }
+    %>
+    
+    # 添加 debug 库文件
+    <%
+    if (typeof dependencies !== 'undefined' && dependencies.library_debug && Array.isArray(dependencies.library_debug)) {
+      for (let i = 0; i < dependencies.library_debug.length; i++) {
+        let dep = dependencies.library_debug[i];
+        if (dep.name) {
+          if (dep.copy_flag !== true && dep.copy_flag !== "true") {
+    %>
+    target_link_libraries(<%= cmake.TARGET %> PRIVATE <%= dep.name %>)
+    <%
+          }
+          // 收集 RPATH 信息
+          if (dep.target_dir) {
+            let rpath = dep.target_dir.replace(/^\//, '//');
+            // 检查是否包含 ORIGIN
+            if (rpath.includes('ORIGIN')) {
+              has_origin_debug = true;
+            } else {
+              // 用户自定义路径，去重
+              if (!custom_rpaths_debug.includes(rpath)) {
+                custom_rpaths_debug.push(rpath);
+              }
+            }
+          }
+          if (dep.fileName && dep.fileName.endsWith(".so")) {
+    %>
+    # 将动态库拷贝到输出目录的 lib/ 下,与 rpath ($ORIGIN/lib) 对应,便于部署到板子
+    add_custom_command(TARGET <%= cmake.TARGET %> POST_BUILD
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${CMAKE_BINARY_DIR}/../bin/debug/lib"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+                "${CMAKE_SOURCE_DIR}/../<%= dep.library_path %>/<%= dep.fileName %>"
+                "${CMAKE_BINARY_DIR}/../bin/debug/lib/"
+    )
+    list(APPEND CLEAN_LIB_DIRS "${CMAKE_BINARY_DIR}/../bin/debug/lib")
+    <%
+          }
+        }
+      }
+    }
+    %>
+    
+    # 动态库运行时搜索路径(rpath),取自依赖的 target_dir
+    # 用户自定义路径优先，然后是 $ORIGIN/lib（如果有 ORIGIN 路径）
+    set(RPATH_DIRS "")
+    <%
+    // 先添加自定义路径
+    if (custom_rpaths_debug.length > 0) {
+      for (let i = 0; i < custom_rpaths_debug.length; i++) {
+    %>
+    list(APPEND RPATH_DIRS "<%= custom_rpaths_debug[i] %>")
+    <%
+      }
+    }
+    // 如果有 ORIGIN 路径，添加 $ORIGIN/lib
+    if (has_origin_debug) {
+    %>
+    list(APPEND RPATH_DIRS "$ORIGIN/lib")
+    <%
+    }
+    %>
+    
+    if(RPATH_DIRS)
+        set_target_properties(<%= cmake.TARGET %> PROPERTIES
+            BUILD_RPATH "${RPATH_DIRS}"
+        )
+    endif()
+    
+    # clean 时一并删除拷贝到输出目录 lib/ 下的 .so
+    if(CLEAN_LIB_DIRS)
+        set_property(TARGET <%= cmake.TARGET %> APPEND PROPERTY ADDITIONAL_CLEAN_FILES ${CLEAN_LIB_DIRS})
+    endif()
+    
+else()
+    # 添加 release 库文件目录
+    <%
+    // 收集 release 的 RPATH 信息
+    let custom_rpaths_release = [];
+    let has_origin_release = false;
+    
+    if (typeof dependencies !== 'undefined' && dependencies.library_release && Array.isArray(dependencies.library_release)) {
+      for (let i = 0; i < dependencies.library_release.length; i++) {
+        let dep = dependencies.library_release[i];
+        if (dep.library_path) {
+          if (dep.copy_flag !== true && dep.copy_flag !== "true") {
+    %>
+    set(LIBRARY_FILE1 "${CMAKE_SOURCE_DIR}/../<%= dep.library_path %>")
+    target_link_directories(<%= cmake.TARGET %> PRIVATE ${LIBRARY_FILE1})
+    <%
+          }
+        }
+      }
+    }
+    %>
+    
+    # 添加 release 库文件
+    <%
+    if (typeof dependencies !== 'undefined' && dependencies.library_release && Array.isArray(dependencies.library_release)) {
+      for (let i = 0; i < dependencies.library_release.length; i++) {
+        let dep = dependencies.library_release[i];
+        if (dep.name) {
+          if (dep.copy_flag !== true && dep.copy_flag !== "true") {
+    %>
+    target_link_libraries(<%= cmake.TARGET %> PRIVATE <%= dep.name %>)
+    <%
+          }
+          // 收集 RPATH 信息
+          if (dep.target_dir) {
+            let rpath = dep.target_dir.replace(/^\//, '//');
+            // 检查是否包含 ORIGIN
+            if (rpath.includes('ORIGIN')) {
+              has_origin_release = true;
+            } else {
+              if (!custom_rpaths_release.includes(rpath)) {
+                custom_rpaths_release.push(rpath);
+              }
+            }
+          }
+          if (dep.fileName && dep.fileName.endsWith(".so")) {
+    %>
+    # 将动态库拷贝到输出目录的 lib/ 下,与 rpath ($ORIGIN/lib) 对应,便于部署到板子
+    add_custom_command(TARGET <%= cmake.TARGET %> POST_BUILD
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${CMAKE_BINARY_DIR}/../bin/release/lib"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+                "${CMAKE_SOURCE_DIR}/../<%= dep.library_path %>/<%= dep.fileName %>"
+                "${CMAKE_BINARY_DIR}/../bin/release/lib/"
+    )
+    list(APPEND CLEAN_LIB_DIRS "${CMAKE_BINARY_DIR}/../bin/release/lib")
+    <%
+          }
+        }
+      }
+    }
+    %>
+    
+    # 动态库运行时搜索路径(rpath),取自依赖的 target_dir
+    # 用户自定义路径优先，然后是 $ORIGIN/lib（如果有 ORIGIN 路径）
+    set(RPATH_DIRS "")
+    <%
+    // 先添加自定义路径
+    if (custom_rpaths_release.length > 0) {
+      for (let i = 0; i < custom_rpaths_release.length; i++) {
+    %>
+    list(APPEND RPATH_DIRS "<%= custom_rpaths_release[i] %>")
+    <%
+      }
+    }
+    // 如果有 ORIGIN 路径，添加 $ORIGIN/lib
+    if (has_origin_release) {
+    %>
+    list(APPEND RPATH_DIRS "$ORIGIN/lib")
+    <%
+    }
+    %>
+    
+    if(RPATH_DIRS)
+        set_target_properties(<%= cmake.TARGET %> PROPERTIES
+            BUILD_RPATH "${RPATH_DIRS}"
+        )
+    endif()
+    
+    # clean 时一并删除拷贝到输出目录 lib/ 下的 .so
+    if(CLEAN_LIB_DIRS)
+        set_property(TARGET <%= cmake.TARGET %> APPEND PROPERTY ADDITIONAL_CLEAN_FILES ${CLEAN_LIB_DIRS})
+    endif()
+endif()
+
+#参数选项
+# 设置不同构建类型的编译选项（C++ 语言）
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    # Debug 模式：-g 调试符号，-O0 禁用优化，定义 DEBUG 宏
+    target_compile_definitions(<%= cmake.TARGET %> PRIVATE DEBUG)
+    set(CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -g -O0 <%= cmake.PARAME %>")
+else()
+    # Release 模式：-O2 优化，定义 NDEBUG 宏（禁用 assert）
+    target_compile_definitions(<%= cmake.TARGET %> PRIVATE NDEBUG)
+    set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} -O2 <%= cmake.PARAME %>")
+endif()
+
+# 设置输出目录（bin/）
+set_target_properties(<%= cmake.TARGET %> PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/../bin"
+)
+
+set_target_properties(<%= cmake.TARGET %> PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY_DEBUG "${CMAKE_BINARY_DIR}/../bin/debug"
+    RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_BINARY_DIR}/../bin/release"
+)

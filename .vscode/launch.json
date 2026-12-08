@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "debug_yolo",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "/home/j/QSemOSIdeProjects/yolov7-1201WS/QSemosGRP/yolo/bin/debug/main",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb-multiarch",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "sourceFileMap": {},
+      "preLaunchTask": "debug_task",
+      "miDebuggerServerAddress": "172.16.10.55:1234"
+    }
+  ]
+}

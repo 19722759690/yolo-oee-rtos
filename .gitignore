@@ -1,0 +1,18 @@
+# 大模型文件（任意层级）
+**/*.onnx
+**/*.tar
+**/*.avi
+detailyolo7.txt
+modelok.tar
+
+# 模型目录
+model/
+modelok.tar
+
+# 结果目录
+result/
+
+# 编译产物
+*.o
+*.so
+build/
